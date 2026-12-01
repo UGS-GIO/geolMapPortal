@@ -2411,7 +2411,7 @@ function queryUnits(evt){
     })
     .catch(function (error) {
     //console.log("Acrgis online Server erro. Server said: ", error);
-    byId('udTab').innerHTML = "<div>Server is grumpy. We'll tickle his belly and you can try again in a second.</div>";
+    byId('udTab').innerHTML = "<div>Data service temporarily unavailable. Please try clicking again in a few moments.</div>";
     //$("#unitsPane").hide();
     }); 
 }
